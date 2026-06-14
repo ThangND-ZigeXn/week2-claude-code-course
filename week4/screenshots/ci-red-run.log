@@ -1,0 +1,58 @@
+
+X week4/thangnd-capstone Week 4 Standup Harness CI ThangND-ZigeXn/claude-code-course#3 · 27506061651
+Triggered via pull_request less than a minute ago
+
+JOBS
+X Test standup harness in 8s (ID 81297374714)
+  ✓ Set up job
+  ✓ Run actions/checkout@v4
+  ✓ Setup Node
+  ✓ Install dependencies
+  X Run tests (gate)
+  - Post Setup Node
+  ✓ Post Run actions/checkout@v4
+  ✓ Complete job
+
+ANNOTATIONS
+! Node.js 20 actions are deprecated. The following actions are running on Node.js 20 and may not work as expected: actions/checkout@v4, actions/setup-node@v4. Actions will be forced to run with Node.js 24 by default starting June 16th, 2026. Node.js 20 will be removed from the runner on September 16th, 2026. Please check if updated versions of these actions are available that support Node.js 24. To opt into Node.js 24 now, set the FORCE_JAVASCRIPT_ACTIONS_TO_NODE24=true environment variable on the runner or in your workflow file. Once Node.js 24 becomes the default, you can temporarily opt out by setting ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Test standup harness: .github#2
+
+X Process completed with exit code 1.
+Test standup harness: .github#54
+
+X AssertionError: expected 252 to be 202 // Object.is equality
+
+- Expected
++ Received
+
+- 202
++ 252
+
+ ❯ standup-lib/format-activity.test.js:45:25
+
+
+Test standup harness: week4/standup-lib/format-activity.test.js#45
+
+
+To see what failed, try: gh run view 27506061651 --log-failed
+View this run on GitHub: https://github.com/ThangND-ZigeXn/claude-code-course/actions/runs/27506061651
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1201901Z     ^[[90m 47| ^[[39m
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1202433Z ^[[2m   Start at ^[[22m 17:08:20
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1203010Z 
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1204029Z ^[[2m   Duration ^[[22m 311ms^[[2m (transform 37ms, setup 0ms, collect 28ms, tests 17ms, environment 0ms, prepare 71ms)^[[22m
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1205810Z ^[[31m^[[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯^[[22m^[[39m
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1206180Z 
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1206438Z 
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1212595Z 
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1248319Z ##[error]AssertionError: expected 252 to be 202 // Object.is equality
+Test standup harness	Run tests (gate)	
+Test standup harness	Run tests (gate)	- Expected
+Test standup harness	Run tests (gate)	+ Received
+Test standup harness	Run tests (gate)	
+Test standup harness	Run tests (gate)	- 202
+Test standup harness	Run tests (gate)	+ 252
+Test standup harness	Run tests (gate)	
+Test standup harness	Run tests (gate)	 ❯ standup-lib/format-activity.test.js:45:25
+Test standup harness	Run tests (gate)	
+Test standup harness	Run tests (gate)	
+Test standup harness	Run tests (gate)	2026-06-14T17:08:21.1461477Z ##[error]Process completed with exit code 1.

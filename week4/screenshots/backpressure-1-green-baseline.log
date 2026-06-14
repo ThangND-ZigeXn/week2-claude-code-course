@@ -1,0 +1,14 @@
+
+> week4-standup-harness@1.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 /Users/thangnd/Documents/claude-code-course/week4
+
+ ✓ standup-lib/format-activity.test.js (16 tests) 6ms
+
+ Test Files  1 passed (1)
+      Tests  16 passed (16)
+   Start at  00:02:26
+   Duration  468ms (transform 26ms, setup 0ms, collect 20ms, tests 6ms, environment 0ms, prepare 56ms)
+

@@ -1,0 +1,15 @@
+{
+  "name": "week4-standup-harness",
+  "version": "1.0.0",
+  "description": "Level-6 harness (tests + validators) for the Daily Standup AI Agent",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "biome check standup-lib"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8"
+  }
+}
