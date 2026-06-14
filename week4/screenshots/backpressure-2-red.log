@@ -1,0 +1,37 @@
+
+> week4-standup-harness@1.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 /Users/thangnd/Documents/claude-code-course/week4
+
+ ❯ standup-lib/format-activity.test.js (16 tests | 1 failed) 13ms
+   × formatActivity > strips tags, collapses whitespace, and truncates Slack messages to 200 chars 7ms
+     → expected 252 to be 202 // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  standup-lib/format-activity.test.js > formatActivity > strips tags, collapses whitespace, and truncates Slack messages to 200 chars
+AssertionError: expected 252 to be 202 // Object.is equality
+
+- Expected
++ Received
+
+- 202
++ 252
+
+ ❯ standup-lib/format-activity.test.js:45:25
+     43|     expect(line).not.toContain("<@U123>");
+     44|     // "- " prefix (2) + 200 chars of content
+     45|     expect(line.length).toBe(2 + 200);
+       |                         ^
+     46|   });
+     47| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 15 passed (16)
+   Start at  00:02:50
+   Duration  559ms (transform 30ms, setup 0ms, collect 23ms, tests 13ms, environment 0ms, prepare 67ms)
+

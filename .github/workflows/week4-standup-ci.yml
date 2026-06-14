@@ -1,0 +1,34 @@
+name: Week 4 Standup Harness CI
+
+# Level-6 gate: runs the standup bot's test suite on every change to week4/**
+# and blocks the build on failure. This is the automated backpressure.
+on:
+  push:
+    paths:
+      - "week4/**"
+      - ".github/workflows/week4-standup-ci.yml"
+  pull_request:
+    paths:
+      - "week4/**"
+      - ".github/workflows/week4-standup-ci.yml"
+
+jobs:
+  test:
+    name: Test standup harness
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: week4
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run tests (gate)
+        run: npm test
