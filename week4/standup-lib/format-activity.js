@@ -49,7 +49,7 @@ export function formatActivity(items, today) {
     // Slack message shape: { type: 'message', text: '...' }
     if (it.type === "message" && it.text) {
       const txt = it.text.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
-      if (txt.length > 0) messages.push(txt.slice(0, 200));
+      if (txt.length > 0) messages.push(txt.slice(0, 250)); // DEMO BUG: should be 200
     }
   }
 
